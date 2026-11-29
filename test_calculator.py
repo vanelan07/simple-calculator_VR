@@ -17,7 +17,7 @@ class TestCalculator(unittest.TestCase):
 
   def test_divide_by_zero(self):
     self.assertEqual(divide(10,0),
-                     "err. Division by zero")
+                     "Error! Division by zero.")
 
 if __name__ == "__main__":
   unittest.main()
